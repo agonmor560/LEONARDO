@@ -1,0 +1,1317 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE ode SYSTEM "content.dtd">
+<ode xmlns="http://www.intef.es/xsd/ode" version="2.0">
+<userPreferences>
+  <userPreference>
+    <key>theme</key>
+    <value>base</value>
+  </userPreference>
+</userPreferences>
+<odeResources>
+  <odeResource>
+    <key>odeId</key>
+    <value>20260425190940FM1GTR</value>
+  </odeResource>
+  <odeResource>
+    <key>odeVersionId</key>
+    <value>20260425190940SHTATE</value>
+  </odeResource>
+  <odeResource>
+    <key>exe_version</key>
+    <value>3.0</value>
+  </odeResource>
+</odeResources>
+<odeProperties>
+  <odeProperty>
+    <key>pp_title</key>
+    <value>Leonardo Da Vinci</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_subtitle</key>
+    <value>STEAM</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_author</key>
+    <value>Ana González Moreno</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_description</key>
+    <value>El alumnado de segundo y cuarto de Primaria trabajarán para la creación de materiales a través de la investigación sobre Leonardo Da Vinci. Se trabajará desde distintas áreas: Artística , Ciencias, Inglés y Lengua.</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_lang</key>
+    <value>es</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_license</key>
+    <value>creative commons: attribution - share alike 4.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_licenseUrl</key>
+    <value>https://creativecommons.org/licenses/by-sa/4.0/</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_theme</key>
+    <value>base</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_exelearning_version</key>
+    <value>v4.0.0-beta2</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_modified</key>
+    <value>1777134567704</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addExeLink</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addPagination</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addSearchBox</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addAccessibilityToolbar</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addMathJax</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>exportSource</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_globalFont</key>
+    <value>default</value>
+  </odeProperty>
+</odeProperties>
+<odeNavStructures>
+<odeNavStructure>
+  <odePageId>page-moek1ceo-u0f4kmcjo</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Presentación y descripción del proyecto</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Presentación y descripción del proyecto</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Página nueva</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>Presentación y descripción del proyecto</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-moek1ceo-u0f4kmcjo</odePageId>
+      <odeBlockId>block-1776201156330-d9lae7bh5</odeBlockId>
+      <blockName>Sitio web externo</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-moek1ceo-u0f4kmcjo</odePageId>
+          <odeBlockId>block-1776201156330-d9lae7bh5</odeBlockId>
+          <odeIdeviceId>idevice-1776201156327-qtyhl7blf</odeIdeviceId>
+          <odeIdeviceTypeName>external-website</odeIdeviceTypeName>
+          <htmlView><![CDATA[      <div id="iframeWebsiteIdevice">       <iframe src="https://view.genially.com/69babec272651cdc40636a04" size="2" width="600" height="300" style="width:100%;">      </iframe>      <div class="iframe-error-message" style="display:none;">No se puede mostrar un iframe en HTTP en una web HTTPS.</div>       </div>      ]]></htmlView>
+          <jsonProperties></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-moek1cep-1vlmnqews</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Protección de datos personales y garantías de derechos</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Protección de datos personales y garantías de derechos</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Protección de datos personales y garantías de derechos</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>Protección de datos personales y garantías de derechos</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-moek1cep-1vlmnqews</odePageId>
+      <odeBlockId>block-1776202535671-aum3wihkm</odeBlockId>
+      <blockName>Galería de imágenes</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-moek1cep-1vlmnqews</odePageId>
+          <odeBlockId>block-1776202535671-aum3wihkm</odeBlockId>
+          <odeIdeviceId>idevice-1776202535668-fkaz01d24</odeIdeviceId>
+          <odeIdeviceTypeName>image-gallery</odeIdeviceTypeName>
+          <htmlView><![CDATA[<!-- Idevice Example template start -->
+<div class="exe-image-gallery-template">
+  <!-- Idevice content start -->
+  
+            <div class="imageGallery-IDevice">
+                <div class="imageGallery-body"><div id="imageContainer_0" class="imageContainer"> <a idevice-id="idevice-1776202535668-fkaz01d24" title="" href="{{context_path}}/content/resources/SEGURA copia.jpg" class="imageLink">  <div class="imageElement">   <img src="{{context_path}}/content/resources/SEGURA copia.jpg" height="128" width="128" title="" alt="" titlelink="" author="" authorlink="" license="" licenselink=""/>  </div> </a></div>
+                </div>
+            </div>
+  <!-- Idevice content end -->
+</div>
+<!-- Idevice Example template end -->]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1776202535668-fkaz01d24","img_0":{"img":"{{context_path}}/content/resources/SEGURA copia.jpg","thumbnail":"{{context_path}}/content/resources/SEGURA copia.jpg","title":"","linktitle":"","author":"","linkauthor":"","license":""}}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-moek1cep-f5owtheo6</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Descripción del producto final</pageName>
+  <odeNavStructureOrder>2</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Descripción del producto final</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Descripción del producto final</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-moek1cep-f5owtheo6</odePageId>
+      <odeBlockId>block-1776371512329-jnz363zwk</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-moek1cep-f5owtheo6</odePageId>
+          <odeBlockId>block-1776371512329-jnz363zwk</odeBlockId>
+          <odeIdeviceId>idevice-1776371512327-dvn481u36</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p style="text-align: justify;"><strong>STORY JUMPER<br /><br /></strong></p>
+<p>La herramienta digital que voy a escoger es<strong> StoryJumper.</strong></p>
+<p>El objetivo para el uso de esta herramienta es introducir una herramienta en la que el alumnado sea capaz de manejarse con su nivel de competencia digital. Debido a que estoy en un centro de compensatoria no todo el alumnado dispone de nuevas tecnologías en su casa o ha usado antes un ordenador. Por todo esto considero la herramienta intuitiva y de uso sencillo ya que hasta incluso te ofrece el mismo programa imágenes para incluir, sin tener que tener un nivel o destreza alto a la hora de buscar imágenes libres, descargarlas, ubicarlas luego para introducirlas, etc. De esta manera el alumnado sentirá que avanza y que es capaz de plasmar los objetivos que se le marcan a través de esta herramienta.</p>
+<p>El alumnado que lo usará será de segundo y cuarto de primaria y en ambos casos tienen poco nivel de competencia digital sobretodo con los pequeños y con los grandes sólo en algunos casos hay alumnado que se maneja algo más.</p>
+<p>Esta herramienta también nos deja incluir sus voces para relatar la historia de vida de Leonardo Da Vinci de una manera sencilla y se consigue crear una revista o cuento digital súper chulo. Ya hemos llegado a usar esta herramienta para crear alguna cosa más sencilla con anterioridad.<br /> <br /></p>
+<p style="text-align: justify;"><strong><br /></strong></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1776371512327-dvn481u36","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p style=\"text-align: justify;\"><strong>STORY JUMPER<br /><br /></strong></p>\n<p>La herramienta digital que voy a escoger es<strong> StoryJumper.</strong></p>\n<p>El objetivo para el uso de esta herramienta es introducir una herramienta en la que el alumnado sea capaz de manejarse con su nivel de competencia digital. Debido a que estoy en un centro de compensatoria no todo el alumnado dispone de nuevas tecnologías en su casa o ha usado antes un ordenador. Por todo esto considero la herramienta intuitiva y de uso sencillo ya que hasta incluso te ofrece el mismo programa imágenes para incluir, sin tener que tener un nivel o destreza alto a la hora de buscar imágenes libres, descargarlas, ubicarlas luego para introducirlas, etc. De esta manera el alumnado sentirá que avanza y que es capaz de plasmar los objetivos que se le marcan a través de esta herramienta.</p>\n<p>El alumnado que lo usará será de segundo y cuarto de primaria y en ambos casos tienen poco nivel de competencia digital sobretodo con los pequeños y con los grandes sólo en algunos casos hay alumnado que se maneja algo más.</p>\n<p>Esta herramienta también nos deja incluir sus voces para relatar la historia de vida de Leonardo Da Vinci de una manera sencilla y se consigue crear una revista o cuento digital súper chulo. Ya hemos llegado a usar esta herramienta para crear alguna cosa más sencilla con anterioridad.<br /> <br /></p>\n<p style=\"text-align: justify;\"><strong><br /></strong></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-moek1cep-vggkncjkw</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Leonardo Da Vinci</pageName>
+  <odeNavStructureOrder>3</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Leonardo Da Vinci</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Leonardo Da Vinci</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-moek1cep-vggkncjkw</odePageId>
+      <odeBlockId>block-1776371999418-ig677s0yr</odeBlockId>
+      <blockName>Sitio web externo</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-moek1cep-vggkncjkw</odePageId>
+          <odeBlockId>block-1776371999418-ig677s0yr</odeBlockId>
+          <odeIdeviceId>idevice-1776371999416-eupcge71q</odeIdeviceId>
+          <odeIdeviceTypeName>external-website</odeIdeviceTypeName>
+          <htmlView><![CDATA[      <div id="iframeWebsiteIdevice">       <iframe src=" https://padlet.com/xuttysuky/mi-sandbox-audaz-wji11jn7vwlashbd" size="2" width="600" height="300" style="width:100%;">      </iframe>      <div class="iframe-error-message" style="display:none;">No se puede mostrar un iframe en HTTP en una web HTTPS.</div>       </div>      ]]></htmlView>
+          <jsonProperties></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-moek1cep-suh9njzbp</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Herramientas</pageName>
+  <odeNavStructureOrder>4</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Herramientas</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Herramientas</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>Herramientas</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-moek1cep-suh9njzbp</odePageId>
+      <odeBlockId>block-1776372078647-jlscgyr4o</odeBlockId>
+      <blockName>Sitio web externo</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-moek1cep-suh9njzbp</odePageId>
+          <odeBlockId>block-1776372078647-jlscgyr4o</odeBlockId>
+          <odeIdeviceId>idevice-1776372078645-na6duhd4u</odeIdeviceId>
+          <odeIdeviceTypeName>external-website</odeIdeviceTypeName>
+          <htmlView><![CDATA[      <div id="iframeWebsiteIdevice">       <iframe src="https://view.genially.com/5eaae70c7b8ef50d76d15e35" size="2" width="600" height="300" style="width:100%;">      </iframe>      <div class="iframe-error-message" style="display:none;">No se puede mostrar un iframe en HTTP en una web HTTPS.</div>       </div>      ]]></htmlView>
+          <jsonProperties></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-moek1cep-s4clqkdp9</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Línea del tiempo</pageName>
+  <odeNavStructureOrder>5</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Línea del tiempo</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Línea del tiempo</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-moek1cep-s4clqkdp9</odePageId>
+      <odeBlockId>block-1776372217775-ilgccgndc</odeBlockId>
+      <blockName>Galería de imágenes</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-moek1cep-s4clqkdp9</odePageId>
+          <odeBlockId>block-1776372217775-ilgccgndc</odeBlockId>
+          <odeIdeviceId>idevice-1776372217772-5qs7hh8sa</odeIdeviceId>
+          <odeIdeviceTypeName>image-gallery</odeIdeviceTypeName>
+          <htmlView><![CDATA[<!-- Idevice Example template start -->
+<div class="exe-image-gallery-template">
+  <!-- Idevice content start -->
+  
+            <div class="imageGallery-IDevice">
+                <div class="imageGallery-body"><div id="imageContainer_0" class="imageContainer"> <a idevice-id="idevice-1776372217772-5qs7hh8sa" title="" href="{{context_path}}/content/resources/Leonardo Da Vinci.jpg copia.jpg" class="imageLink">  <div class="imageElement">   <img src="{{context_path}}/content/resources/Leonardo Da Vinci.jpg copia.jpg" height="128" width="128" title="" alt="" titlelink="" author="" authorlink="" license="" licenselink=""/>  </div> </a></div>
+                </div>
+            </div>
+  <!-- Idevice content end -->
+</div>
+<!-- Idevice Example template end -->]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1776372217772-5qs7hh8sa","img_0":{"img":"{{context_path}}/content/resources/Leonardo Da Vinci.jpg copia.jpg","thumbnail":"{{context_path}}/content/resources/Leonardo Da Vinci.jpg copia.jpg","title":"","linktitle":"","author":"","linkauthor":"","license":""}}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-moek1ceq-0hejmch6r</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Criterios de evaluación</pageName>
+  <odeNavStructureOrder>6</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Criterios de evaluación</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Criterios de evaluación</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-moek1ceq-0hejmch6r</odePageId>
+      <odeBlockId>block-1776373450233-ktq204vwi</odeBlockId>
+      <blockName>Sitio web externo</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-moek1ceq-0hejmch6r</odePageId>
+          <odeBlockId>block-1776373450233-ktq204vwi</odeBlockId>
+          <odeIdeviceId>idevice-1776373450231-64on987o9</odeIdeviceId>
+          <odeIdeviceTypeName>external-website</odeIdeviceTypeName>
+          <htmlView><![CDATA[      <div id="iframeWebsiteIdevice">       <iframe src="https://docs.google.com/document/d/1ibFz9fVgsXGIt9ziOsBGKwMOmlFylfRFAqdEpPp21DQ/edit?usp=sharing" size="2" width="600" height="300" style="width:100%;">      </iframe>      <div class="iframe-error-message" style="display:none;">No se puede mostrar un iframe en HTTP en una web HTTPS.</div>       </div>      ]]></htmlView>
+          <jsonProperties></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-moek1ceq-jyss0lewu</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Instrumentos de evaluación</pageName>
+  <odeNavStructureOrder>7</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Instrumentos de evaluación</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Instrumentos de evaluación</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-moek1ceq-jyss0lewu</odePageId>
+      <odeBlockId>block-1776373546353-lxkgf386k</odeBlockId>
+      <blockName>Sitio web externo</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-moek1ceq-jyss0lewu</odePageId>
+          <odeBlockId>block-1776373546353-lxkgf386k</odeBlockId>
+          <odeIdeviceId>idevice-1776373546350-2019tjy8v</odeIdeviceId>
+          <odeIdeviceTypeName>external-website</odeIdeviceTypeName>
+          <htmlView><![CDATA[      <div id="iframeWebsiteIdevice">       <iframe src="https://docs.google.com/forms/d/e/1FAIpQLSc3A7OHPmj1PTZ3JYRLAozYr9zRFhxhjldfZXVm0BAsnHR57w/viewform?usp=publish-editor" size="2" width="600" height="300" style="width:100%;">      </iframe>      <div class="iframe-error-message" style="display:none;">No se puede mostrar un iframe en HTTP en una web HTTPS.</div>       </div>      ]]></htmlView>
+          <jsonProperties></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-moek1ceq-4b0935cyv</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Principios DUA</pageName>
+  <odeNavStructureOrder>8</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Principios DUA</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Principios DUA</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-moek1ceq-4b0935cyv</odePageId>
+      <odeBlockId>block-1776373954552-r2wwyxb0g</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-moek1ceq-4b0935cyv</odePageId>
+          <odeBlockId>block-1776373954552-r2wwyxb0g</odeBlockId>
+          <odeIdeviceId>idevice-1776373954550-nko73rpu3</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Mi aula al igual que todas supongo es un aula heterogénea.</p>
+<p>Tengo las siguientes necesidades en mi aula:</p>
+<p>- Alumna invidente (recibe atención domiciliaria), para facilitar la integración cuando está bien de salud suele venir al aula y aprovecho sobretodo para los proyectos como este para que trabaje con los compañeros.</p>
+<p>- Alumno TEA nivel 1, está muy bien integrado en el grupo y llevo trabajando con él cuatro años ,a él le suelo dejar más tiempo de trabajo en la misma tarea y todo más simplificado.</p>
+<p>- Y un par de alumnos TDAH. Suelo trabajar mucho con imágenes, suelen ser mi ayudantes y las canciones suelen ayudarles.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1776373954550-nko73rpu3","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Mi aula al igual que todas supongo es un aula heterogénea.</p>\n<p>Tengo las siguientes necesidades en mi aula:</p>\n<p>- Alumna invidente (recibe atención domiciliaria), para facilitar la integración cuando está bien de salud suele venir al aula y aprovecho sobretodo para los proyectos como este para que trabaje con los compañeros.</p>\n<p>- Alumno TEA nivel 1, está muy bien integrado en el grupo y llevo trabajando con él cuatro años ,a él le suelo dejar más tiempo de trabajo en la misma tarea y todo más simplificado.</p>\n<p>- Y un par de alumnos TDAH. Suelo trabajar mucho con imágenes, suelen ser mi ayudantes y las canciones suelen ayudarles.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-moek1ceq-e69jjx87z</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Créditos</pageName>
+  <odeNavStructureOrder>9</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Créditos</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Créditos</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-moek1ceq-e69jjx87z</odePageId>
+      <odeBlockId>block-1776374321035-afqx0v4kv</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-moek1ceq-e69jjx87z</odePageId>
+          <odeBlockId>block-1776374321035-afqx0v4kv</odeBlockId>
+          <odeIdeviceId>idevice-1776374321033-niwf2yqt5</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Autoría: Ana González Moreno</p>
+<p>Descripción:  Este proyecto hemos trabajado desde un proyecto Etwinning. Ha sido una investigación y experimentación desde distintas áreas (STEAM) para aprender cosas de Leonardo Da Vinci. Se ha trabajado con la colaboración de un colegio Italiano y el nuestro.</p>
+<p>Licencia de uso: Todo el trabajo es casero menos el boceto de la rúbrica de cotejo que se ha cogido la idea de la web de CEDE.</p>
+<p>Botón para la descarga del archivo editable.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1776374321033-niwf2yqt5","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Autoría: Ana González Moreno</p>\n<p>Descripción:  Este proyecto hemos trabajado desde un proyecto Etwinning. Ha sido una investigación y experimentación desde distintas áreas (STEAM) para aprender cosas de Leonardo Da Vinci. Se ha trabajado con la colaboración de un colegio Italiano y el nuestro.</p>\n<p>Licencia de uso: Todo el trabajo es casero menos el boceto de la rúbrica de cotejo que se ha cogido la idea de la web de CEDE.</p>\n<p>Botón para la descarga del archivo editable.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-moek1ceq-e69jjx87z</odePageId>
+      <odeBlockId>block-1776786656194-axy09yhjq</odeBlockId>
+      <blockName>Descargar el archivo fuente</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-moek1ceq-e69jjx87z</odePageId>
+          <odeBlockId>block-1776786656194-axy09yhjq</odeBlockId>
+          <odeIdeviceId>idevice-1776786656192-mhytboj7c</odeIdeviceId>
+          <odeIdeviceTypeName>download-source-file</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-download-package-instructions"><table class="exe-table exe-package-info"><caption>Información general sobre este recurso educativo</caption>
+<tbody>
+<tr>
+<th>Título</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-title">Leonardo Da Vinci</span></td>
+</tr>
+<tr>
+<th>Descripción</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-description">El alumnado de segundo y cuarto de Primaria trabajarán para la creación de materiales a través de la investigación sobre Leonardo Da Vinci. Se trabajará desde distintas áreas: Artística , Ciencias, Inglés y Lengua.</span></td>
+</tr>
+<tr>
+<th>Autoría</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-author">Ana González Moreno</span></td>
+</tr>
+<tr>
+<th>Licencia</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-license">creative commons: attribution - share alike 4.0</span></td>
+</tr>
+</tbody>
+</table>
+<p style="text-align: center;">Este contenido fue creado con <a href="http://exelearning.net/">eXeLearning</a>, el editor libre y de fuente abierta diseñado para crear recursos educativos.</p></div><p class="exe-download-package-link"><a download="exe-package:elp-name" href="exe-package:elp" style="background-color:#107275;color:#ffffff;">Descargar el archivo .elpx</a></p>]]></htmlView>
+          <jsonProperties></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-moek1ceq-ct3x8tk6v</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Guía Didáctica</pageName>
+  <odeNavStructureOrder>10</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Guía Didáctica</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Guía Didáctica</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-moek1ceq-ct3x8tk6v</odePageId>
+      <odeBlockId>block-1776788793832-rhq21l73x</odeBlockId>
+      <blockName>Sitio web externo</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-moek1ceq-ct3x8tk6v</odePageId>
+          <odeBlockId>block-1776788793832-rhq21l73x</odeBlockId>
+          <odeIdeviceId>idevice-1776788793829-h0u3xbb6b</odeIdeviceId>
+          <odeIdeviceTypeName>external-website</odeIdeviceTypeName>
+          <htmlView><![CDATA[      <div id="iframeWebsiteIdevice">       <iframe src="https://docs.google.com/document/d/1ibFz9fVgsXGIt9ziOsBGKwMOmlFylfRFAqdEpPp21DQ/edit?usp=sharing" size="2" width="600" height="300" style="width:100%;">      </iframe>      <div class="iframe-error-message" style="display:none;">No se puede mostrar un iframe en HTTP en una web HTTPS.</div>       </div>      ]]></htmlView>
+          <jsonProperties></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-moek1ceq-clcfqtnwr</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Metadatos</pageName>
+  <odeNavStructureOrder>11</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Metadatos</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Metadatos</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-moek1ceq-clcfqtnwr</odePageId>
+      <odeBlockId>block-1776789069894-pdn6tpevq</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-moek1ceq-clcfqtnwr</odePageId>
+          <odeBlockId>block-1776789069894-pdn6tpevq</odeBlockId>
+          <odeIdeviceId>idevice-1776789069892-09y4ktp5s</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Metadato 1</p>
+<p><a href="FileName%20	%20Captura%20de%20pantalla%202026-03-18%20a%20las%2016.11.10.png%20%20FileSize%20	%204.7%20MB%20%20FileModifyDate%20	%202026:04:21%2016:32:45+0000%20%20FileAccessDate%20	%202026:04:21%2016:32:45+0000%20%20FileInodeChangeDate%20	%202026:04:21%2016:32:45+0000%20%20FilePermissions%20	%20-rw-rw-r--%20%20FileType%20	%20PNG%20%20FileTypeExtension%20	%20png%20%20MIMEType%20	%20image/png%20%20ExifByteOrder%20	%20Big-endian%20(Motorola,%20MM)%20%20ImageWidth%20	%201306%20%20ImageHeight%20	%201848%20%20BitDepth%20	%208%20%20ColorType%20	%20RGB%20with%20Alpha%20%20Compression%20	%20Deflate/Inflate%20%20Filter%20	%20Adaptive%20%20Interlace%20	%20Noninterlaced%20%20ProfileName%20	%20ICC%20Profile%20%20PixelsPerUnitX%20	%205669%20%20PixelsPerUnitY%20	%205669%20%20PixelUnits%20	%20meters%20%20AppleDataOffsets%20	%20(Binary%20data%2028%20bytes,%20use%20-b%20option%20to%20extract)%20%20ProfileCMMType%20	%20Apple%20Computer%20Inc.%20%20ProfileVersion%20	%202.1.0%20%20ProfileClass%20	%20Display%20Device%20Profile%20%20ColorSpaceData%20	%20RGB%20%20%20ProfileConnectionSpace%20	%20XYZ%20%20%20ProfileDateTime%20	%202026:01:14%2023:24:11+0000%20%20ProfileFileSignature%20	%20acsp%20%20PrimaryPlatform%20	%20Apple%20Computer%20Inc.%20%20CMMFlags%20	%20Not%20Embedded,%20Independent%20%20DeviceManufacturer%20	%20Apple%20Computer%20Inc.%20%20DeviceModel%20	%20%20%20DeviceAttributes%20	%20Reflective,%20Glossy,%20Positive,%20Color%20%20RenderingIntent%20	%20Perceptual%20%20ConnectionSpaceIlluminant%20	%200.9642%201%200.82491%20%20ProfileCreator%20	%20Apple%20Computer%20Inc.%20%20ProfileID%20	%200%20%20ProfileDescription%20	%20Display%20%20ProfileDescriptionML-hr-HR%20	%20iMac%20%20ProfileDescriptionML-ko-KR%20	%20iMac%20%20ProfileDescriptionML-nb-NO%20	%20iMac%20%20ProfileDescriptionML-hu-HU%20	%20iMac%20%20ProfileDescriptionML-cs-CZ%20	%20iMac%20%20ProfileDescriptionML-sl-SI%20	%20iMac%20%20ProfileDescriptionML-da-DK%20	%20iMac%20%20ProfileDescriptionML-nl-NL%20	%20iMac%20%20ProfileDescriptionML-fi-FI%20	%20iMac%20%20ProfileDescriptionML-it-IT%20	%20iMac%20%20ProfileDescriptionML-es-ES%20	%20iMac%20%20ProfileDescriptionML-ro-RO%20	%20iMac%20%20ProfileDescriptionML-fr-CA%20	%20iMac%20%20ProfileDescriptionML-uk-UA%20	%20iMac%20%20ProfileDescriptionML-he-IL%20	%20iMac%20%20ProfileDescriptionML-zh-TW%20	%20iMac%20%20ProfileDescriptionML-vi-VN%20	%20iMac%20%20ProfileDescriptionML-sk-SK%20	%20iMac%20%20ProfileDescriptionML-zh-CN%20	%20iMac%20%20ProfileDescriptionML-ru-RU%20	%20iMac%20%20ProfileDescriptionML-en-GB%20	%20iMac%20%20ProfileDescriptionML-fr-FR%20	%20iMac%20%20ProfileDescriptionML-hi-IN%20	%20iMac%20%20ProfileDescriptionML-th-TH%20	%20iMac%20%20ProfileDescriptionML-ca-ES%20	%20iMac%20%20ProfileDescriptionML-en-AU%20	%20iMac%20%20ProfileDescriptionML-es-XL%20	%20iMac%20%20ProfileDescriptionML-de-DE%20	%20iMac%20%20ProfileDescriptionML%20	%20iMac%20%20ProfileDescriptionML-pt-BR%20	%20iMac%20%20ProfileDescriptionML-pl-PL%20	%20iMac%20%20ProfileDescriptionML-el-GR%20	%20iMac%20%20ProfileDescriptionML-sv-SE%20	%20iMac%20%20ProfileDescriptionML-tr-TR%20	%20iMac%20%20ProfileDescriptionML-pt-PT%20	%20iMac%20%20ProfileDescriptionML-ja-JP%20	%20iMac%20%20ProfileCopyright%20	%20Copyright%20Apple%20Inc.,%202026%20%20MediaWhitePoint%20	%200.95045%201%201.08905%20%20RedMatrixColumn%20	%200.51512%200.2412%20-0.00105%20%20GreenMatrixColumn%20	%200.29198%200.69225%200.04189%20%20BlueMatrixColumn%20	%200.1571%200.06657%200.78407%20%20RedTRC%20	%20(Binary%20data%202060%20bytes,%20use%20-b%20option%20to%20extract)%20%20VideoCardGamma%20	%20(Binary%20data%2048%20bytes,%20use%20-b%20option%20to%20extract)%20%20NativeDisplayInfo%20	%20(Binary%20data%2062%20bytes,%20use%20-b%20option%20to%20extract)%20%20MakeAndModel%20	%20(Binary%20data%2040%20bytes,%20use%20-b%20option%20to%20extract)%20%20BlueTRC%20	%20(Binary%20data%202060%20bytes,%20use%20-b%20option%20to%20extract)%20%20GreenTRC%20	%20(Binary%20data%202060%20bytes,%20use%20-b%20option%20to%20extract)%20%20XResolution%20	%20144%20%20YResolution%20	%20144%20%20ResolutionUnit%20	%20inches%20%20UserComment%20	%20Screenshot%20%20ExifImageWidth%20	%201306%20%20ExifImageHeight%20	%201848%20%20XMPToolkit%20	%20XMP%20Core%206.0.0%20%20ImageSize%20	%201306x1848%20%20Megapixels%20	%202.4" id="link_0"><img src="{{context_path}}/content/resources/mceclip0.png" width="308" height="436" /></a></p>
+<p><a href="FileName%20	%20IMG_7466.jpeg%20%20FileSize%20	%203.2%20MB%20%20FileModifyDate%20	%202026:04:21%2016:37:34+0000%20%20FileAccessDate%20	%202026:04:21%2016:37:34+0000%20%20FileInodeChangeDate%20	%202026:04:21%2016:37:34+0000%20%20FilePermissions%20	%20-rw-rw-r--%20%20FileType%20	%20JPEG%20%20FileTypeExtension%20	%20jpg%20%20MIMEType%20	%20image/jpeg%20%20ExifByteOrder%20	%20Big-endian%20(Motorola,%20MM)%20%20ImageWidth%20	%204032%20%20ImageHeight%20	%203024%20%20EncodingProcess%20	%20Baseline%20DCT,%20Huffman%20coding%20%20BitsPerSample%20	%208%20%20ColorComponents%20	%203%20%20YCbCrSubSampling%20	%20YCbCr4:2:0%20(2%202)%20%20JFIFVersion%20	%201.02%20%20ResolutionUnit%20	%20inches%20%20XResolution%20	%2072%20%20YResolution%20	%2072%20%20Make%20	%20Apple%20%20Model%20	%20iPhone%2011%20%20Orientation%20	%20Rotate%2090%20CW%20%20Software%20	%2015.3.1%20%20ModifyDate%20	%202022:04:17%2023:15:58+0000%20%20HostComputer%20	%20iPhone%2011%20%20YCbCrPositioning%20	%20Centered%20%20ExposureTime%20	%201/100%20%20FNumber%20	%201.8%20%20ExposureProgram%20	%20Program%20AE%20%20ISO%20	%20100%20%20ExifVersion%20	%200232%20%20DateTimeOriginal%20	%202022:04:17%2023:15:58+0000%20%20CreateDate%20	%202022:04:17%2023:15:58+0000%20%20OffsetTime%20	%20+02:00%20%20OffsetTimeOriginal%20	%20+02:00%20%20OffsetTimeDigitized%20	%20+02:00%20%20ComponentsConfiguration%20	%20Y,%20Cb,%20Cr,%20-%20%20ShutterSpeedValue%20	%201/100%20%20ApertureValue%20	%201.8%20%20BrightnessValue%20	%204.051551502%20%20ExposureCompensation%20	%200%20%20MeteringMode%20	%20Multi-segment%20%20Flash%20	%20Off,%20Did%20not%20fire%20%20FocalLength%20	%204.2%20mm%20%20SubjectArea%20	%202002%201505%202213%201324%20%20SubSecTimeOriginal%20	%20267%20%20SubSecTimeDigitized%20	%20267%20%20FlashpixVersion%20	%200100%20%20ColorSpace%20	%20Uncalibrated%20%20ExifImageWidth%20	%204032%20%20ExifImageHeight%20	%203024%20%20SensingMethod%20	%20One-chip%20color%20area%20%20SceneType%20	%20Directly%20photographed%20%20ExposureMode%20	%20Auto%20%20WhiteBalance%20	%20Auto%20%20FocalLengthIn35mmFormat%20	%2026%20mm%20%20SceneCaptureType%20	%20Standard%20%20LensInfo%20	%201.539999962-4.25mm%20f/1.8-2.4%20%20LensMake%20	%20Apple%20%20LensModel%20	%20iPhone%2011%20back%20dual%20wide%20camera%204.25mm%20f/1.8%20%20CompositeImage%20	%20General%20Composite%20Image%20%20Compression%20	%20JPEG%20(old-style)%20%20ThumbnailOffset%20	%202358%20%20ThumbnailLength%20	%207219%20%20ThumbnailImage%20	%20(Binary%20data%207219%20bytes,%20use%20-b%20option%20to%20extract)%20%20MakerNoteVersion%20	%2014%20%20RunTimeFlags%20	%20Valid%20%20RunTimeValue%20	%2088131514481333%20%20RunTimeScale%20	%201000000000%20%20RunTimeEpoch%20	%200%20%20AEStable%20	%20Yes%20%20AETarget%20	%20188%20%20AEAverage%20	%20192%20%20AFStable%20	%20Yes%20%20AccelerationVector%20	%20-0.03272856025%200.01385982148%20-0.9974239469%20%20FocusDistanceRange%20	%200.47%20-%200.76%20m%20%20ImageCaptureType%20	%20Photo%20%20LivePhotoVideoIndex%20	%20575676416%20%20HDRHeadroom%20	%200%20%20SignalToNoiseRatio%20	%2040.66771699%20%20PhotoIdentifier%20	%2093BBDF03-CE18-45F3-BAD8-F5BF12F7E7D7%20%20FocusPosition%20	%20132%20%20SemanticStyleRenderingVer%20	%20true%20%20ProfileCMMType%20	%20Apple%20Computer%20Inc.%20%20ProfileVersion%20	%204.0.0%20%20ProfileClass%20	%20Display%20Device%20Profile%20%20ColorSpaceData%20	%20RGB%20%20%20ProfileConnectionSpace%20	%20XYZ%20%20%20ProfileDateTime%20	%202022:01:01%2000:00:00+0000%20%20ProfileFileSignature%20	%20acsp%20%20PrimaryPlatform%20	%20Apple%20Computer%20Inc.%20%20CMMFlags%20	%20Not%20Embedded,%20Independent%20%20DeviceManufacturer%20	%20Apple%20Computer%20Inc.%20%20DeviceModel%20	%20%20%20DeviceAttributes%20	%20Reflective,%20Glossy,%20Positive,%20Color%20%20RenderingIntent%20	%20Perceptual%20%20ConnectionSpaceIlluminant%20	%200.9642%201%200.82491%20%20ProfileCreator%20	%20Apple%20Computer%20Inc.%20%20ProfileID%20	%20ecfda38e388547c36db4bd4f7ada182f%20%20ProfileDescription%20	%20Display%20P3%20%20ProfileCopyright%20	%20Copyright%20Apple%20Inc.,%202022%20%20MediaWhitePoint%20	%200.96419%201%200.82489%20%20RedMatrixColumn%20	%200.51512%200.2412%20-0.00105%20%20GreenMatrixColumn%20	%200.29198%200.69225%200.04189%20%20BlueMatrixColumn%20	%200.1571%200.06657%200.78407%20%20RedTRC%20	%20(Binary%20data%2032%20bytes,%20use%20-b%20option%20to%20extract)%20%20ChromaticAdaptation%20	%201.04788%200.02292%20-0.0502%200.02959%200.99048%20-0.01706%20-0.00923%200.01508%200.75168%20%20BlueTRC%20	%20(Binary%20data%2032%20bytes,%20use%20-b%20option%20to%20extract)%20%20GreenTRC%20	%20(Binary%20data%2032%20bytes,%20use%20-b%20option%20to%20extract)%20%20RunTimeSincePowerUp%20	%2024:28:52%20%20Aperture%20	%201.8%20%20ImageSize%20	%204032x3024%20%20Megapixels%20	%2012.2%20%20ScaleFactor35efl%20	%206.1%20%20ShutterSpeed%20	%201/100%20%20SubSecCreateDate%20	%202022:04:17%2023:15:58+0200%20%20SubSecDateTimeOriginal%20	%202022:04:17%2023:15:58+0200%20%20SubSecModifyDate%20	%202022:04:17%2023:15:58+0200%20%20CircleOfConfusion%20	%200.005%20mm%20%20FOV%20	%2069.4%20deg%20%20FocalLength35efl%20	%204.2%20mm%20(35%20mm%20equivalent:%2026.0%20mm)%20%20HyperfocalDistance%20	%202.04%20m%20%20LightValue%20	%208.3%20%20LensID%20	%20iPhone%2011%20back%20dual%20wide%20camera%204.25mm%20f/1.8" id="link_1">Metadato 2</a></p>
+<p><img src="{{context_path}}/content/resources/mceclip1.jpg" width="307" height="409" /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1776789069892-09y4ktp5s","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Metadato 1</p>\n<p><a href=\"FileName%20\t%20Captura%20de%20pantalla%202026-03-18%20a%20las%2016.11.10.png%20%20FileSize%20\t%204.7%20MB%20%20FileModifyDate%20\t%202026:04:21%2016:32:45+0000%20%20FileAccessDate%20\t%202026:04:21%2016:32:45+0000%20%20FileInodeChangeDate%20\t%202026:04:21%2016:32:45+0000%20%20FilePermissions%20\t%20-rw-rw-r--%20%20FileType%20\t%20PNG%20%20FileTypeExtension%20\t%20png%20%20MIMEType%20\t%20image/png%20%20ExifByteOrder%20\t%20Big-endian%20(Motorola,%20MM)%20%20ImageWidth%20\t%201306%20%20ImageHeight%20\t%201848%20%20BitDepth%20\t%208%20%20ColorType%20\t%20RGB%20with%20Alpha%20%20Compression%20\t%20Deflate/Inflate%20%20Filter%20\t%20Adaptive%20%20Interlace%20\t%20Noninterlaced%20%20ProfileName%20\t%20ICC%20Profile%20%20PixelsPerUnitX%20\t%205669%20%20PixelsPerUnitY%20\t%205669%20%20PixelUnits%20\t%20meters%20%20AppleDataOffsets%20\t%20(Binary%20data%2028%20bytes,%20use%20-b%20option%20to%20extract)%20%20ProfileCMMType%20\t%20Apple%20Computer%20Inc.%20%20ProfileVersion%20\t%202.1.0%20%20ProfileClass%20\t%20Display%20Device%20Profile%20%20ColorSpaceData%20\t%20RGB%20%20%20ProfileConnectionSpace%20\t%20XYZ%20%20%20ProfileDateTime%20\t%202026:01:14%2023:24:11+0000%20%20ProfileFileSignature%20\t%20acsp%20%20PrimaryPlatform%20\t%20Apple%20Computer%20Inc.%20%20CMMFlags%20\t%20Not%20Embedded,%20Independent%20%20DeviceManufacturer%20\t%20Apple%20Computer%20Inc.%20%20DeviceModel%20\t%20%20%20DeviceAttributes%20\t%20Reflective,%20Glossy,%20Positive,%20Color%20%20RenderingIntent%20\t%20Perceptual%20%20ConnectionSpaceIlluminant%20\t%200.9642%201%200.82491%20%20ProfileCreator%20\t%20Apple%20Computer%20Inc.%20%20ProfileID%20\t%200%20%20ProfileDescription%20\t%20Display%20%20ProfileDescriptionML-hr-HR%20\t%20iMac%20%20ProfileDescriptionML-ko-KR%20\t%20iMac%20%20ProfileDescriptionML-nb-NO%20\t%20iMac%20%20ProfileDescriptionML-hu-HU%20\t%20iMac%20%20ProfileDescriptionML-cs-CZ%20\t%20iMac%20%20ProfileDescriptionML-sl-SI%20\t%20iMac%20%20ProfileDescriptionML-da-DK%20\t%20iMac%20%20ProfileDescriptionML-nl-NL%20\t%20iMac%20%20ProfileDescriptionML-fi-FI%20\t%20iMac%20%20ProfileDescriptionML-it-IT%20\t%20iMac%20%20ProfileDescriptionML-es-ES%20\t%20iMac%20%20ProfileDescriptionML-ro-RO%20\t%20iMac%20%20ProfileDescriptionML-fr-CA%20\t%20iMac%20%20ProfileDescriptionML-uk-UA%20\t%20iMac%20%20ProfileDescriptionML-he-IL%20\t%20iMac%20%20ProfileDescriptionML-zh-TW%20\t%20iMac%20%20ProfileDescriptionML-vi-VN%20\t%20iMac%20%20ProfileDescriptionML-sk-SK%20\t%20iMac%20%20ProfileDescriptionML-zh-CN%20\t%20iMac%20%20ProfileDescriptionML-ru-RU%20\t%20iMac%20%20ProfileDescriptionML-en-GB%20\t%20iMac%20%20ProfileDescriptionML-fr-FR%20\t%20iMac%20%20ProfileDescriptionML-hi-IN%20\t%20iMac%20%20ProfileDescriptionML-th-TH%20\t%20iMac%20%20ProfileDescriptionML-ca-ES%20\t%20iMac%20%20ProfileDescriptionML-en-AU%20\t%20iMac%20%20ProfileDescriptionML-es-XL%20\t%20iMac%20%20ProfileDescriptionML-de-DE%20\t%20iMac%20%20ProfileDescriptionML%20\t%20iMac%20%20ProfileDescriptionML-pt-BR%20\t%20iMac%20%20ProfileDescriptionML-pl-PL%20\t%20iMac%20%20ProfileDescriptionML-el-GR%20\t%20iMac%20%20ProfileDescriptionML-sv-SE%20\t%20iMac%20%20ProfileDescriptionML-tr-TR%20\t%20iMac%20%20ProfileDescriptionML-pt-PT%20\t%20iMac%20%20ProfileDescriptionML-ja-JP%20\t%20iMac%20%20ProfileCopyright%20\t%20Copyright%20Apple%20Inc.,%202026%20%20MediaWhitePoint%20\t%200.95045%201%201.08905%20%20RedMatrixColumn%20\t%200.51512%200.2412%20-0.00105%20%20GreenMatrixColumn%20\t%200.29198%200.69225%200.04189%20%20BlueMatrixColumn%20\t%200.1571%200.06657%200.78407%20%20RedTRC%20\t%20(Binary%20data%202060%20bytes,%20use%20-b%20option%20to%20extract)%20%20VideoCardGamma%20\t%20(Binary%20data%2048%20bytes,%20use%20-b%20option%20to%20extract)%20%20NativeDisplayInfo%20\t%20(Binary%20data%2062%20bytes,%20use%20-b%20option%20to%20extract)%20%20MakeAndModel%20\t%20(Binary%20data%2040%20bytes,%20use%20-b%20option%20to%20extract)%20%20BlueTRC%20\t%20(Binary%20data%202060%20bytes,%20use%20-b%20option%20to%20extract)%20%20GreenTRC%20\t%20(Binary%20data%202060%20bytes,%20use%20-b%20option%20to%20extract)%20%20XResolution%20\t%20144%20%20YResolution%20\t%20144%20%20ResolutionUnit%20\t%20inches%20%20UserComment%20\t%20Screenshot%20%20ExifImageWidth%20\t%201306%20%20ExifImageHeight%20\t%201848%20%20XMPToolkit%20\t%20XMP%20Core%206.0.0%20%20ImageSize%20\t%201306x1848%20%20Megapixels%20\t%202.4\" id=\"link_0\"><img src=\"{{context_path}}/content/resources/mceclip0.png\" width=\"308\" height=\"436\" /></a></p>\n<p><a href=\"FileName%20\t%20IMG_7466.jpeg%20%20FileSize%20\t%203.2%20MB%20%20FileModifyDate%20\t%202026:04:21%2016:37:34+0000%20%20FileAccessDate%20\t%202026:04:21%2016:37:34+0000%20%20FileInodeChangeDate%20\t%202026:04:21%2016:37:34+0000%20%20FilePermissions%20\t%20-rw-rw-r--%20%20FileType%20\t%20JPEG%20%20FileTypeExtension%20\t%20jpg%20%20MIMEType%20\t%20image/jpeg%20%20ExifByteOrder%20\t%20Big-endian%20(Motorola,%20MM)%20%20ImageWidth%20\t%204032%20%20ImageHeight%20\t%203024%20%20EncodingProcess%20\t%20Baseline%20DCT,%20Huffman%20coding%20%20BitsPerSample%20\t%208%20%20ColorComponents%20\t%203%20%20YCbCrSubSampling%20\t%20YCbCr4:2:0%20(2%202)%20%20JFIFVersion%20\t%201.02%20%20ResolutionUnit%20\t%20inches%20%20XResolution%20\t%2072%20%20YResolution%20\t%2072%20%20Make%20\t%20Apple%20%20Model%20\t%20iPhone%2011%20%20Orientation%20\t%20Rotate%2090%20CW%20%20Software%20\t%2015.3.1%20%20ModifyDate%20\t%202022:04:17%2023:15:58+0000%20%20HostComputer%20\t%20iPhone%2011%20%20YCbCrPositioning%20\t%20Centered%20%20ExposureTime%20\t%201/100%20%20FNumber%20\t%201.8%20%20ExposureProgram%20\t%20Program%20AE%20%20ISO%20\t%20100%20%20ExifVersion%20\t%200232%20%20DateTimeOriginal%20\t%202022:04:17%2023:15:58+0000%20%20CreateDate%20\t%202022:04:17%2023:15:58+0000%20%20OffsetTime%20\t%20+02:00%20%20OffsetTimeOriginal%20\t%20+02:00%20%20OffsetTimeDigitized%20\t%20+02:00%20%20ComponentsConfiguration%20\t%20Y,%20Cb,%20Cr,%20-%20%20ShutterSpeedValue%20\t%201/100%20%20ApertureValue%20\t%201.8%20%20BrightnessValue%20\t%204.051551502%20%20ExposureCompensation%20\t%200%20%20MeteringMode%20\t%20Multi-segment%20%20Flash%20\t%20Off,%20Did%20not%20fire%20%20FocalLength%20\t%204.2%20mm%20%20SubjectArea%20\t%202002%201505%202213%201324%20%20SubSecTimeOriginal%20\t%20267%20%20SubSecTimeDigitized%20\t%20267%20%20FlashpixVersion%20\t%200100%20%20ColorSpace%20\t%20Uncalibrated%20%20ExifImageWidth%20\t%204032%20%20ExifImageHeight%20\t%203024%20%20SensingMethod%20\t%20One-chip%20color%20area%20%20SceneType%20\t%20Directly%20photographed%20%20ExposureMode%20\t%20Auto%20%20WhiteBalance%20\t%20Auto%20%20FocalLengthIn35mmFormat%20\t%2026%20mm%20%20SceneCaptureType%20\t%20Standard%20%20LensInfo%20\t%201.539999962-4.25mm%20f/1.8-2.4%20%20LensMake%20\t%20Apple%20%20LensModel%20\t%20iPhone%2011%20back%20dual%20wide%20camera%204.25mm%20f/1.8%20%20CompositeImage%20\t%20General%20Composite%20Image%20%20Compression%20\t%20JPEG%20(old-style)%20%20ThumbnailOffset%20\t%202358%20%20ThumbnailLength%20\t%207219%20%20ThumbnailImage%20\t%20(Binary%20data%207219%20bytes,%20use%20-b%20option%20to%20extract)%20%20MakerNoteVersion%20\t%2014%20%20RunTimeFlags%20\t%20Valid%20%20RunTimeValue%20\t%2088131514481333%20%20RunTimeScale%20\t%201000000000%20%20RunTimeEpoch%20\t%200%20%20AEStable%20\t%20Yes%20%20AETarget%20\t%20188%20%20AEAverage%20\t%20192%20%20AFStable%20\t%20Yes%20%20AccelerationVector%20\t%20-0.03272856025%200.01385982148%20-0.9974239469%20%20FocusDistanceRange%20\t%200.47%20-%200.76%20m%20%20ImageCaptureType%20\t%20Photo%20%20LivePhotoVideoIndex%20\t%20575676416%20%20HDRHeadroom%20\t%200%20%20SignalToNoiseRatio%20\t%2040.66771699%20%20PhotoIdentifier%20\t%2093BBDF03-CE18-45F3-BAD8-F5BF12F7E7D7%20%20FocusPosition%20\t%20132%20%20SemanticStyleRenderingVer%20\t%20true%20%20ProfileCMMType%20\t%20Apple%20Computer%20Inc.%20%20ProfileVersion%20\t%204.0.0%20%20ProfileClass%20\t%20Display%20Device%20Profile%20%20ColorSpaceData%20\t%20RGB%20%20%20ProfileConnectionSpace%20\t%20XYZ%20%20%20ProfileDateTime%20\t%202022:01:01%2000:00:00+0000%20%20ProfileFileSignature%20\t%20acsp%20%20PrimaryPlatform%20\t%20Apple%20Computer%20Inc.%20%20CMMFlags%20\t%20Not%20Embedded,%20Independent%20%20DeviceManufacturer%20\t%20Apple%20Computer%20Inc.%20%20DeviceModel%20\t%20%20%20DeviceAttributes%20\t%20Reflective,%20Glossy,%20Positive,%20Color%20%20RenderingIntent%20\t%20Perceptual%20%20ConnectionSpaceIlluminant%20\t%200.9642%201%200.82491%20%20ProfileCreator%20\t%20Apple%20Computer%20Inc.%20%20ProfileID%20\t%20ecfda38e388547c36db4bd4f7ada182f%20%20ProfileDescription%20\t%20Display%20P3%20%20ProfileCopyright%20\t%20Copyright%20Apple%20Inc.,%202022%20%20MediaWhitePoint%20\t%200.96419%201%200.82489%20%20RedMatrixColumn%20\t%200.51512%200.2412%20-0.00105%20%20GreenMatrixColumn%20\t%200.29198%200.69225%200.04189%20%20BlueMatrixColumn%20\t%200.1571%200.06657%200.78407%20%20RedTRC%20\t%20(Binary%20data%2032%20bytes,%20use%20-b%20option%20to%20extract)%20%20ChromaticAdaptation%20\t%201.04788%200.02292%20-0.0502%200.02959%200.99048%20-0.01706%20-0.00923%200.01508%200.75168%20%20BlueTRC%20\t%20(Binary%20data%2032%20bytes,%20use%20-b%20option%20to%20extract)%20%20GreenTRC%20\t%20(Binary%20data%2032%20bytes,%20use%20-b%20option%20to%20extract)%20%20RunTimeSincePowerUp%20\t%2024:28:52%20%20Aperture%20\t%201.8%20%20ImageSize%20\t%204032x3024%20%20Megapixels%20\t%2012.2%20%20ScaleFactor35efl%20\t%206.1%20%20ShutterSpeed%20\t%201/100%20%20SubSecCreateDate%20\t%202022:04:17%2023:15:58+0200%20%20SubSecDateTimeOriginal%20\t%202022:04:17%2023:15:58+0200%20%20SubSecModifyDate%20\t%202022:04:17%2023:15:58+0200%20%20CircleOfConfusion%20\t%200.005%20mm%20%20FOV%20\t%2069.4%20deg%20%20FocalLength35efl%20\t%204.2%20mm%20(35%20mm%20equivalent:%2026.0%20mm)%20%20HyperfocalDistance%20\t%202.04%20m%20%20LightValue%20\t%208.3%20%20LensID%20\t%20iPhone%2011%20back%20dual%20wide%20camera%204.25mm%20f/1.8\" id=\"link_1\">Metadato 2</a></p>\n<p><img src=\"{{context_path}}/content/resources/mceclip1.jpg\" width=\"307\" height=\"409\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+</odeNavStructures>
+</ode>
